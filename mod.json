@@ -1,0 +1,80 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "mamdowna67213769.click-counter",
+    "name": "Click Counter",
+    "version": "v1.0.0",
+    "developer": "mamdowna67213769",
+    "description": "Counts your clicks per attempt, per level and in total.",
+    "settings": {
+        "show-attempt": {
+            "type": "bool",
+            "name": "Show attempt clicks",
+            "description": "Clicks since your last respawn.",
+            "default": true
+        },
+        "show-level": {
+            "type": "bool",
+            "name": "Show level clicks",
+            "description": "All clicks you have ever made on the current level.",
+            "default": true
+        },
+        "show-total": {
+            "type": "bool",
+            "name": "Show total clicks",
+            "description": "All clicks across every level.",
+            "default": true
+        },
+        "show-cps": {
+            "type": "bool",
+            "name": "Show CPS",
+            "description": "Clicks in the last second, plus the highest value this attempt.",
+            "default": true
+        },
+        "show-summary": {
+            "type": "bool",
+            "name": "Summary on level complete",
+            "description": "Show a notification with your click count when you beat a level.",
+            "default": true
+        },
+        "count-movement": {
+            "type": "bool",
+            "name": "Count left and right",
+            "description": "In platformer levels, also count move-left and move-right presses.",
+            "default": false
+        },
+        "position": {
+            "type": "string",
+            "name": "Position",
+            "description": "Screen corner for the counter.",
+            "default": "Top Left",
+            "one-of": ["Top Left", "Top Right", "Bottom Left", "Bottom Right"]
+        },
+        "scale": {
+            "type": "float",
+            "name": "Text size",
+            "default": 0.4,
+            "min": 0.2,
+            "max": 1.0,
+            "control": {
+                "slider": true,
+                "slider-step": 0.05
+            }
+        },
+        "opacity": {
+            "type": "int",
+            "name": "Opacity (%)",
+            "default": 70,
+            "min": 10,
+            "max": 100,
+            "control": {
+                "slider": true
+            }
+        }
+    }
+}
