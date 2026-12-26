@@ -4,10 +4,9 @@ Counts your clicks in Geometry Dash 2.2091 (Geode 6.1.0).
 
 ## Get the mod
 
-GitHub builds the mod after every push.
+[Download the mod (.geode file)](https://github.com/mamdowna67213769/click-counter-v2/releases/latest/download/mamdowna67213769.click-counter.geode)
 
-1. Open the **Actions** tab and wait for "Build Geode Mod" to finish.
-2. Open that run and download **Build Output** at the bottom. It is a zip with the `.geode` file for Windows, Mac, Android and iOS.
+It works on Windows, Mac, Android and iOS. GitHub rebuilds it and updates this download after every change to `main`.
 
 The developer name in `mod.json` is `mamdowna67213769`. Change it there if you like.
 
